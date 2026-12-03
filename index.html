@@ -65,7 +65,7 @@ p+p{margin-top:10px}
 .vs .no small{color:var(--muted)}
 
 /* REQUIREMENTS */
-.reqs{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.reqs{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
 @media (max-width:520px){.reqs{grid-template-columns:1fr}}
 .req{background:#fff;border:2px solid var(--accent-lt);border-radius:var(--r);padding:16px;text-align:left}
 .req .ico{font-size:26px}
@@ -132,6 +132,12 @@ details .body li{margin:3px 0}
 .event .heart{position:absolute;right:-10px;bottom:-24px;font-size:140px;opacity:.15}
 
 .event .maps{display:inline-flex;margin-top:16px;background:#fff;color:var(--red-dk);font-weight:700;padding:11px 18px;border-radius:99px;text-decoration:none;position:relative;z-index:1}
+.ev-btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.event .ev-btns .maps{margin-top:0}
+.imc{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:10px}
+.imc input{width:110px;font:inherit;font-size:14px;padding:8px 12px;border-radius:10px;border:2px solid rgba(255,255,255,.25);background:rgba(255,255,255,.08);color:#fff}
+.imc input::placeholder{color:rgba(255,255,255,.6)}
+.imc span{font-size:14px;font-weight:600;opacity:.9}
 .contact-ev{margin-top:16px;padding-top:14px;border-top:1px solid rgba(255,255,255,.3);display:flex;flex-direction:column;gap:4px;font-size:15px;position:relative;z-index:1}
 .contact-ev a{color:#fff;font-weight:700}
 .contact{background:var(--accent-lt);border-radius:var(--r);padding:16px;font-size:15px}
@@ -182,8 +188,8 @@ footer li{margin:4px 0}
       <div class="stats">
         <div class="stat"><b>25%</b><span>probabilidad de que un hermano sea compatible</span></div>
         <div class="stat"><b>~70%</b><span>de los pacientes no tiene un familiar compatible y depende de un desconocido</span></div>
-        <div class="stat"><b>520.850</b><span>donantes en el REDMO a cierre de 2025</span></div>
-        <div class="stat"><b>77</b><span>personas se inscriben cada día en España (2026)</span></div>
+        <div class="stat"><b>532.996</b><span>personas registradas en el REDMO (agosto 2026)</span></div>
+        <div class="stat"><b>77</b><span>personas se inscriben cada día en España (enero–agosto 2026)</span></div>
       </div>
       <p class="note">Los donantes jóvenes dan mejores resultados en el trasplante: por eso solo se inscriben nuevos donantes de 18 a 40 años. Tú, universitario/a, eres el perfil más buscado.</p>
     </section>
@@ -194,6 +200,7 @@ footer li{margin:4px 0}
       <div class="reqs">
         <div class="req"><div class="ico">🎂</div><b>18–40 años</b><span>para inscribirte (sigues activo hasta los 60)</span></div>
         <div class="req"><div class="ico">⚖️</div><b>+50 kg</b><span>de peso</span></div>
+        <div class="req"><div class="ico">📏</div><b>IMC 20–35</b><span>índice de masa corporal (peso ÷ altura²)</span></div>
         <div class="req"><div class="ico">💚</div><b>Buena salud</b><span>sin enfermedades graves o transmisibles</span></div>
       </div>
 
@@ -201,6 +208,9 @@ footer li{margin:4px 0}
         <h3>Test rápido: ¿podrías inscribirte?</h3>
         <div class="q" data-q="edad"><p>¿Tienes entre 18 y 40 años?</p><div class="opts"><button data-a="si">Sí</button><button data-a="no">No</button></div></div>
         <div class="q" data-q="peso"><p>¿Pesas más de 50 kg?</p><div class="opts"><button data-a="si">Sí</button><button data-a="no">No</button></div></div>
+        <div class="q" data-q="imc"><p>¿Tu IMC está entre 20 y 35?</p>
+          <div class="imc"><input id="imcPeso" type="number" inputmode="decimal" placeholder="Peso (kg)"><input id="imcAlt" type="number" inputmode="decimal" placeholder="Altura (cm)"><span id="imcOut">Calcúlalo aquí</span></div>
+          <div class="opts"><button data-a="si">Sí</button><button data-a="no">No</button><button data-a="duda">No lo sé</button></div></div>
         <div class="q" data-q="salud"><p>¿Estás sano/a, sin enfermedades graves o infecciosas?</p><div class="opts"><button data-a="si">Sí</button><button data-a="no">No</button><button data-a="duda">No lo sé</button></div></div>
         <div class="result" id="quizRes"></div>
       </div>
@@ -210,8 +220,8 @@ footer li{margin:4px 0}
       <span class="kicker">El proceso</span>
       <h2>De la inscripción a salvar una vida</h2>
       <ol class="steps">
-        <li><div><h3>Te informas y firmas</h3><p>Lees la información y firmas el consentimiento informado. ¡Ya lo estás haciendo!</p></div></li>
-        <li><div><h3>Muestra pequeña</h3><p>Un tubo de sangre o un frotis de saliva. Con él se estudia tu tipaje <b>HLA</b> (tu "huella" genética de compatibilidad).</p></div></li>
+        <li><div><h3>Te informas y firmas</h3><p>Te informas (¡ya lo estás haciendo!) y firmas el consentimiento informado el día del registro.</p></div></li>
+        <li><div><h3>Muestra pequeña</h3><p>Una pequeña muestra de sangre. Con ella se estudia tu tipaje <b>HLA</b> (tu "huella" genética de compatibilidad).</p></div></li>
         <li><div><h3>Entras en el REDMO</h3><p>Tus datos se unen al registro mundial: puedes ser compatible con alguien de cualquier país.</p></div></li>
         <li><div><h3>Si eres compatible, te llaman</h3><p>Puede pasar en meses, años… o nunca. Te hacen más pruebas y confirmas si sigues queriendo donar.</p></div></li>
         <li><div><h3>Donas</h3><p>Normalmente por sangre periférica, sin quirófano. Tu médula se regenera por completo.</p></div></li>
@@ -220,7 +230,7 @@ footer li{margin:4px 0}
       <h3 style="margin-top:26px">Las 2 formas de donar</h3>
       <div class="grid2" style="margin-top:8px">
         <div class="card"><span class="kicker">La más habitual</span><h3 style="margin-top:4px">🩸 Sangre periférica</h3><p style="font-size:14.5px">4–5 días antes te pones unas inyecciones subcutáneas de <b>factor de crecimiento (G-CSF)</b> que hacen salir las células madre a la sangre. Luego se recogen por <b>aféresis</b>: como una donación de sangre larga, por el brazo, sin anestesia y sin ingreso.</p></div>
-        <div class="card"><span class="kicker">Según el paciente</span><h3 style="margin-top:4px">🦴 Médula ósea</h3><p style="font-size:14.5px">En quirófano, <b>con anestesia</b>, se extrae médula con punciones en la cresta ilíaca (parte trasera de la cadera). Ingreso de 36–48 h. Después, molestias leves en la zona unos días.</p></div>
+        <div class="card"><span class="kicker">Según el paciente</span><h3 style="margin-top:4px">🦴 Médula ósea</h3><p style="font-size:14.5px">En quirófano, <b>con anestesia</b>, se extrae médula con punciones en la cresta ilíaca (parte trasera de la cadera). Ingreso de 24–36 h. Después, molestias leves en la zona unos días.</p></div>
       </div>
       <p class="note">El método lo decide lo que necesite el paciente, y siempre se acuerda contigo.</p>
     </section>
@@ -231,10 +241,10 @@ footer li{margin:4px 0}
       <div class="myths">
         <button class="myth"><div class="in"><div class="f"><small>Mito</small><p>"Te pinchan en la columna"</p><span class="hint">Toca para ver la realidad ↻</span></div><div class="b"><small>Realidad</small><p>La médula ósea está en los huesos planos, como la cadera. La columna y la médula espinal no se tocan nunca.</p></div></div></button>
         <button class="myth"><div class="in"><div class="f"><small>Mito</small><p>"Duele muchísimo"</p><span class="hint">Toca para ver la realidad ↻</span></div><div class="b"><small>Realidad</small><p>La mayoría dona por aféresis, parecido a donar sangre. Si es por punción, es con anestesia; después puede haber molestias leves unos días.</p></div></div></button>
-        <button class="myth"><div class="in"><div class="f"><small>Mito</small><p>"Pierdes médula para siempre"</p><span class="hint">Toca para ver la realidad ↻</span></div><div class="b"><small>Realidad</small><p>La médula se regenera por completo. Por eso podrías volver a donar si fueras compatible con otro paciente.</p></div></div></button>
-        <button class="myth"><div class="in"><div class="f"><small>Mito</small><p>"Inscribirme = donar ya"</p><span class="hint">Toca para ver la realidad ↻</span></div><div class="b"><small>Realidad</small><p>Inscribirte solo te pone en la lista. Solo donarás si apareces compatible con un paciente, y puedes retirarte cuando quieras.</p></div></div></button>
-        <button class="myth"><div class="in"><div class="f"><small>Mito</small><p>"Seguro que dono a mi familia"</p><span class="hint">Toca para ver la realidad ↻</span></div><div class="b"><small>Realidad</small><p>La donación es anónima, altruista y universal: donas a quien lo necesite, en cualquier parte del mundo.</p></div></div></button>
-        <button class="myth"><div class="in"><div class="f"><small>Mito</small><p>"Mi familia ya será compatible"</p><span class="hint">Toca para ver la realidad ↻</span></div><div class="b"><small>Realidad</small><p>Un hermano solo tiene un 25% de probabilidades. La mayoría de pacientes necesita a un desconocido. Como tú.</p></div></div></button>
+        <button class="myth"><div class="in"><div class="f"><small>Mito</small><p>"Pierdes médula para siempre"</p><span class="hint">Toca para ver la realidad ↻</span></div><div class="b"><small>Realidad</small><p>La médula ósea se regenera por completo.</p></div></div></button>
+        <button class="myth"><div class="in"><div class="f"><small>Mito</small><p>"Inscribirme = donar ya"</p><span class="hint">Toca para ver la realidad ↻</span></div><div class="b"><small>Realidad</small><p>Inscribirte solo te pone en la lista. Solo donarás si apareces compatible con un paciente.</p></div></div></button>
+        <button class="myth"><div class="in"><div class="f"><small>Mito</small><p>"Si me inscribo, me pueden obligar a donar"</p><span class="hint">Toca para ver la realidad ↻</span></div><div class="b"><small>Realidad</small><p>Es totalmente voluntario. Si te llaman, vuelven a preguntarte si quieres donar, y puedes darte de baja del registro cuando quieras.</p></div></div></button>
+        <button class="myth"><div class="in"><div class="f"><small>Mito</small><p>"Mi familia ya será compatible"</p><span class="hint">Toca para ver la realidad ↻</span></div><div class="b"><small>Realidad</small><p>La mayoría de pacientes no tiene un familiar compatible y depende de un donante desconocido. Como tú.</p></div></div></button>
       </div>
     </section>
 
@@ -259,7 +269,7 @@ footer li{margin:4px 0}
 
       <details><summary><span class="qn">4</span>¿Qué tipos de donación hay? ¿Duele?</summary><div class="body">
         <p><b>Sangre periférica (aféresis):</b> sin anestesia, ambulatoria, tras unos días de G-CSF. Puede dar molestias tipo gripe o dolor óseo leve durante el tratamiento.</p>
-        <p><b>Médula ósea (punción en la cadera):</b> en quirófano con anestesia, ingreso de 36–48 h; después, dolor leve en la zona unos días.</p>
+        <p><b>Médula ósea (punción en la cadera):</b> en quirófano con anestesia, ingreso de 24–36 h; después, dolor leve en la zona unos días.</p>
         <p>Siempre bajo control médico, y el método depende de lo que necesite el paciente.</p></div></details>
 
       <details><summary><span class="qn">5</span>¿Qué pasa después de registrarme? ¿Y si soy compatible?</summary><div class="body">
@@ -268,11 +278,11 @@ footer li{margin:4px 0}
         <p style="margin-top:8px">Es anónimo y altruista: no sabrás quién es el paciente. Mantén tus datos de contacto actualizados.</p></div></details>
 
       <details><summary><span class="qn">6</span>¿Qué es la médula ósea exactamente?</summary><div class="body">
-        <p>Es el tejido blando del interior de algunos huesos (cadera, esternón, vértebras, costillas). Contiene las <b>células madre hematopoyéticas</b>, que fabrican todas las células de la sangre.</p>
-        <p><b>No es la médula espinal</b>, que es tejido nervioso dentro de la columna. Popularmente, la médula ósea es el "tuétano".</p></div></details>
+        <p>Es el tejido blando del interior de algunos huesos (cadera, esternón, vértebras, costillas). Contiene las <b>células madre hematopoyéticas</b>, que fabrican todas las células de la sangre.</p></div></details>
 
-      <details><summary><span class="qn">7</span>¿Qué necesito para ser donante?</summary><div class="body">
-        <ul><li>Tener entre 18 y 40 años para inscribirte.</li><li>Pesar más de 50 kg.</li><li>Buena salud, sin enfermedades graves o transmisibles.</li><li>Estar bien informado/a y firmar el consentimiento.</li></ul></div></details>
+      <details><summary><span class="qn">7</span>¿Qué probabilidad hay de que me llamen para donar?</summary><div class="body">
+        <p>Baja, y por eso hacen falta tantos donantes. En el REDMO hay aproximadamente <b>una donación efectiva por cada 1.245 donantes registrados</b>.</p>
+        <p>Puede que te llamen en unos meses, dentro de muchos años o nunca. Cuantos más donantes haya, más fácil es que cada paciente encuentre al suyo.</p></div></details>
 
       <details><summary><span class="qn">8</span>¿Cómo me inscribo en el REDMO? (nacional e internacional)</summary><div class="body">
         <p>El <b>REDMO</b> (Registro Español de Donantes de Médula Ósea) lo gestiona la Fundación Josep Carreras con el Ministerio de Sanidad y la ONT. En Madrid, te inscribes a través del <b>Centro de Transfusión de la Comunidad de Madrid</b>.</p>
@@ -280,7 +290,7 @@ footer li{margin:4px 0}
         <p><b>Lo más fácil:</b> inscribirte el día de la Macrodonación en el campus.</p></div></details>
 
       <details><summary><span class="qn">9</span>¿Cómo se hace una campaña de difusión como esta?</summary><div class="body">
-        <p>Esta campaña la han creado estudiantes de Biotecnología, Biomedicina, Enfermería y Técnico de Laboratorio de la UAX dentro del U-Lab, junto al Centro de Transfusión de Madrid y Equipo Médula: cartelería, vídeos, podcast, charlas en aulas y este QR.</p></div></details>
+        <p>Esta campaña la han creado estudiantes de Biotecnología, Biomedicina, Enfermería y Técnico de Laboratorio de la UAX dentro del U-Lab, junto al Centro de Transfusión de Madrid y Equipo Médula: cartelería, vídeos, podcast, charlas en aulas y esta web, a la que se llega por QR.</p></div></details>
     </section>
 
   </div>
@@ -296,11 +306,13 @@ footer li{margin:4px 0}
       <h3 style="margin-top:6px;font-size:22px">Hazte donante de médula en 10 minutos</h3>
       <ul>
         <li>🕙 De 10:00 a 14:00 h</li>
-        <li>📍 Ágora del campus UAX Villanueva de la Cañada (también campus Chamberí, Málaga y Oviedo)</li>
+        <li>📍 Ágora del campus UAX Villanueva de la Cañada</li>
+        <li>🪪 Trae tu <b>DNI o NIE</b> (el pasaporte no sirve para registrarse)</li>
         <li>🧾 Mesa de información y registro · toma de muestra</li>
         <li>🤝 Con el Centro de Transfusión de la Comunidad de Madrid y Equipo Médula</li>
       </ul>
-      <a class="maps" id="mapsLink" href="https://www.comunidad.madrid/donarsangre" target="_blank" rel="noopener">🌐 Web del Centro de Transfusión</a>
+      <div class="ev-btns"><a class="maps" href="https://www.google.com/maps/search/?api=1&amp;query=Universidad+Alfonso+X+el+Sabio+Villanueva+de+la+Ca%C3%B1ada" target="_blank" rel="noopener">📍 Cómo llegar</a>
+      <a class="maps" href="https://www.comunidad.madrid/salud/donacion-medula-osea" target="_blank" rel="noopener">🌐 Info oficial de médula</a></div>
       <div class="contact-ev">
         <b>¿Dudas? Centro de Transfusión de la Comunidad de Madrid</b>
         <span>📞 Teléfono gratuito: <a href="tel:900303530">900 30 35 30</a></span>
@@ -332,6 +344,18 @@ footer li{margin:4px 0}
 /* Mitos */
 document.querySelectorAll(".myth").forEach(m=>m.addEventListener("click",()=>m.classList.toggle("on")));
 
+/* Calculadora IMC */
+function calcIMC(){
+  const kg=parseFloat(document.getElementById("imcPeso").value), cm=parseFloat(document.getElementById("imcAlt").value);
+  const out=document.getElementById("imcOut");
+  if(!(kg>0&&cm>0)){out.textContent="Calcúlalo aquí";return;}
+  const v=kg/((cm/100)**2), ok=v>=20&&v<=35;
+  out.textContent="Tu IMC: "+v.toFixed(1)+(ok?" ✓":" ✗");
+  const q=document.querySelector('.q[data-q="imc"]');
+  q.querySelector('button[data-a="'+(ok?"si":"no")+'"]').click();
+}
+["imcPeso","imcAlt"].forEach(id=>document.getElementById(id).addEventListener("input",calcIMC));
+
 /* Quiz */
 const ans={};
 document.querySelectorAll(".q").forEach(q=>{
@@ -342,12 +366,13 @@ document.querySelectorAll(".q").forEach(q=>{
 });
 function evalQuiz(){
   const r=document.getElementById("quizRes");
-  if(Object.keys(ans).length<3) return;
+  if(Object.keys(ans).length<4) return;
   let msg;
   if(ans.edad==="no") msg="Ahora mismo no puedes inscribirte en el registro de médula (solo de 18 a 40 años), ¡pero puedes ayudar compartiendo esta página! Y si eres mayor de edad, quizá puedas donar <b>sangre</b>.";
   else if(ans.peso==="no") msg="Para donar hace falta pesar más de 50 kg. Aun así, compartir esta información también salva vidas: ¡pásala!";
+  else if(ans.imc==="no") msg="Para registrarse en Madrid se pide un IMC entre 20 y 35. Aunque ahora no puedas inscribirte, compartir esta información también salva vidas: ¡pásala!";
   else if(ans.salud==="no") msg="Algunas enfermedades impiden donar. Consulta tu caso con el personal sanitario el día de la Macrodonación: ellos te dirán si puedes.";
-  else if(ans.salud==="duda") msg="¡Probablemente sí! Ven el <b>16 de diciembre</b> y el personal sanitario resolverá tus dudas antes de inscribirte.";
+  else if(ans.salud==="duda"||ans.imc==="duda") msg="¡Probablemente sí! Ven el <b>16 de diciembre</b> y el personal sanitario resolverá tus dudas antes de inscribirte.";
   else msg="🎉 <b>¡Cumples los requisitos!</b> Eres justo el perfil que más se necesita. Te esperamos el <b>16 de diciembre de 10 a 14 h</b> en el Ágora.";
   r.innerHTML=msg; r.classList.add("show");
 }

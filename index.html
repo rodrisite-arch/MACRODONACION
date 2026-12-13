@@ -113,6 +113,17 @@ details[open] summary{border-bottom:1px solid var(--line)}
 details .body{padding:14px 16px 16px;font-size:15px;color:#3b3742}
 details .body ul{padding-left:18px;margin-top:6px}
 details .body li{margin:3px 0}
+details .body h4{font-family:"Bricolage Grotesque",Inter,sans-serif;font-size:16.5px;font-weight:700;color:var(--accent-dk);margin:18px 0 6px}
+details .body h4:first-child{margin-top:2px}
+details .body ol{padding-left:20px;margin-top:6px}
+details .body p+p,details .body ul+p,details .body ol+p{margin-top:8px}
+.tbl{overflow-x:auto;margin:10px 0}
+.tbl table{border-collapse:collapse;width:100%;font-size:14px}
+.tbl th,.tbl td{border:1px solid var(--line);padding:7px 9px;text-align:left}
+.tbl th{background:var(--accent-lt)}
+.biblio{margin-top:18px;padding:12px 14px;background:#f7f5f8;border-radius:12px;font-size:12.5px;color:var(--muted)}
+.biblio b{display:block;color:var(--ink);font-size:13px;margin-bottom:4px}
+.biblio li{margin:5px 0;word-break:break-word}
 .qn{display:inline-block;min-width:26px;font-family:"Bricolage Grotesque";font-weight:800;color:var(--accent-dk)}
 
 /* MATERIALS */
@@ -258,48 +269,395 @@ footer li{margin:4px 0}
 
     <section id="m-faq">
       <span class="kicker">Saber más</span>
-      <h2>Las 9 preguntas clave</h2>
-      <p class="lead" style="margin-bottom:14px">Respuestas claras basadas en fuentes oficiales (ONT, REDMO, Centro de Transfusión).</p>
+      <h2>Las 7 preguntas clave</h2>
+      <p class="lead" style="margin-bottom:14px">Respuestas elaboradas por estudiantes de la UAX a partir de fuentes oficiales y contrastadas. Toca cada pregunta para abrirla.</p>
 
-      <details><summary><span class="qn">1</span>¿Qué enfermedades necesitan un trasplante de médula?</summary><div class="body">
-        <ul><li><b>Cánceres de la sangre:</b> leucemias (la indicación principal), linfomas, mieloma múltiple, síndromes mielodisplásicos.</li>
-        <li><b>Fallos de la médula:</b> aplasia medular grave.</li>
-        <li><b>Inmunodeficiencias</b> congénitas graves y algunas <b>enfermedades genéticas</b> de la sangre (p. ej., talasemia).</li></ul>
-        <p style="margin-top:8px">En muchas de ellas, el trasplante es la única opción curativa.</p></div></details>
+      <!-- 1 · Qué es la médula ósea -->
+      <details><summary><span class="qn">1</span>¿Qué es la médula ósea?</summary><div class="body">
+        <h4>¿Qué es la médula ósea?</h4>
+        <p>La médula ósea es un tejido blando y esponjoso que se encuentra en el interior de algunos huesos de nuestro cuerpo. Aunque muchas personas no saben qué es o dónde la podemos encontrar, lo cierto es que cumple una función fundamental para nuestra vida: fabricar las células que forman la sangre. En ella se producen los <b>glóbulos rojos</b>, que transportan oxígeno a todo el cuerpo; los <b>glóbulos blancos</b>, que nos ayudan a defendernos de infecciones y enfermedades; y las <b>plaquetas</b>, que hacen que la sangre coagule y ayudan a parar las hemorragias cuando nos hacemos una herida.</p>
+        <p>En resumen, la médula ósea funciona como una fábrica de células sanguíneas, trabajando constantemente para mantener nuestro organismo en correcto funcionamiento. Por todo ello, mantener una médula ósea sana es de vital importancia para nuestra salud.</p>
 
-      <details><summary><span class="qn">2</span>¿Cómo se prepara al paciente? (inmunodepresión)</summary><div class="body">
-        <p>Antes del trasplante, el paciente recibe el <b>acondicionamiento</b>: quimioterapia (a veces con radioterapia) para eliminar la médula enferma y bajar sus defensas, de modo que no rechace las células del donante.</p>
-        <p>Tras el trasplante sigue con <b>inmunosupresores</b> para evitar el rechazo y la <b>enfermedad injerto contra receptor</b>. Durante semanas está muy expuesto a infecciones, por eso permanece aislado y con medidas de protección hasta que la nueva médula "prende".</p></div></details>
+        <h4>Médula ósea roja y médula ósea amarilla</h4>
+        <p>Cuando hablamos de médula ósea, tenemos que distinguir entre dos tipos: la médula ósea roja y la médula ósea amarilla. La <b>médula ósea amarilla</b> está formada principalmente por tejido graso y actúa como reserva energética, mientras que la <b>médula ósea roja</b> es un tejido hematopoyético encargado de producir las células sanguíneas. Cuando hablamos de donación de médula ósea, nos referimos concretamente a la obtención de células madre hematopoyéticas presentes en la médula ósea roja.</p>
 
-      <details><summary><span class="qn">3</span>¿Qué son las pruebas de histocompatibilidad (HLA)?</summary><div class="body">
-        <p>El <b>HLA</b> son proteínas en la superficie de las células que el sistema inmune usa para distinguir "lo propio" de "lo ajeno". Sus genes están en el <b>cromosoma 6</b> y son de los más variables del genoma.</p>
-        <p>Heredamos un bloque (haplotipo) de cada progenitor, por eso un hermano tiene un 25% de probabilidad de ser idéntico. Entre desconocidos se comparan sobre todo HLA-A, -B, -C, -DRB1 y -DQB1: cuanto más se parezcan, menor riesgo de rechazo.</p></div></details>
+        <h4>Anatomía de la médula ósea roja</h4>
+        <p>La médula ósea roja es un tejido conjuntivo especializado reticular que se encuentra en el interior de los huesos, donde se produce la hematopoyesis, el proceso de formación de células sanguíneas. Esta red de tejido conjuntivo proporciona soporte estructural a las células hematopoyéticas, generando un microambiente que permite su proliferación y diferenciación.</p>
+        <p>Ocupa los espacios del tejido óseo esponjoso y las cavidades medulares de los huesos largos. Su distribución varía con la edad: durante la infancia está presente en prácticamente todos los huesos, mientras que en los adultos se localiza principalmente en las vértebras, costillas, esternón, pelvis y cráneo, así como en algunas partes del fémur y el húmero. En el resto de huesos es sustituida progresivamente por médula ósea amarilla.</p>
 
-      <details><summary><span class="qn">4</span>¿Qué tipos de donación hay? ¿Duele?</summary><div class="body">
-        <p><b>Sangre periférica (aféresis):</b> sin anestesia, ambulatoria, tras unos días de G-CSF. Puede dar molestias tipo gripe o dolor óseo leve durante el tratamiento.</p>
-        <p><b>Médula ósea (punción en la cadera):</b> en quirófano con anestesia, ingreso de 24–36 h; después, dolor leve en la zona unos días.</p>
-        <p>Siempre bajo control médico, y el método depende de lo que necesite el paciente.</p></div></details>
+        <h4>Fisiología de la médula ósea roja</h4>
+        <p>En la médula ósea roja se produce la hematopoyesis, el proceso por el cual se forman las células sanguíneas a partir de <b>células madre hematopoyéticas</b>, que tienen la capacidad de autorrenovarse y diferenciarse en los distintos tipos de células que forman la sangre: glóbulos rojos, glóbulos blancos y plaquetas.</p>
+        <p>Las células madre hematopoyéticas originan un proceso de diferenciación con dos líneas de desarrollo. La <b>línea mieloide</b> dará lugar a los glóbulos rojos, las plaquetas y algunos tipos de glóbulos blancos, y la <b>línea linfoide</b> originará los linfocitos B, los linfocitos T y las células NK, todos ellos implicados en funciones de defensa del organismo.</p>
 
-      <details><summary><span class="qn">5</span>¿Qué pasa después de registrarme? ¿Y si soy compatible?</summary><div class="body">
-        <p>Tus datos y tu tipaje HLA quedan en el REDMO, conectado con los registros de todo el mundo. Lo más probable es que no te llamen nunca, pero si encajas con un paciente:</p>
-        <ul><li>Te contactan para confirmar que sigues queriendo donar.</li><li>Se repiten análisis para confirmar la compatibilidad.</li><li>Te hacen un chequeo médico completo.</li><li>Se acuerda el método y la fecha de la donación.</li></ul>
-        <p style="margin-top:8px">Es anónimo y altruista: no sabrás quién es el paciente. Mantén tus datos de contacto actualizados.</p></div></details>
+        <div class="biblio"><b>Bibliografía</b><ul>
+          <li>Clínica Universidad de Navarra. (s. f.). Médula ósea. En <i>Diccionario médico</i>. <a href="https://www.cun.es/diccionario-medico/terminos/medula-osea" target="_blank" rel="noopener">cun.es</a></li>
+          <li>Células en la médula ósea: estructura, función e investigación. (2026, 3 de agosto). StemCells 21. <a href="https://www.stemcells21.com/es/cells-in-bone-marrow/" target="_blank" rel="noopener">stemcells21.com</a></li>
+          <li>Chapman, J. y Zhang, Y. (2025). <i>Histology, hematopoiesis</i>. StatPearls Publishing. <a href="https://www.ncbi.nlm.nih.gov/books/NBK534246/" target="_blank" rel="noopener">ncbi.nlm.nih.gov</a></li>
+          <li>Torres, A. y Vélez, J. (Directores). (2023, 21 de febrero). <i>Histología de la médula ósea</i> [Vídeo]. <a href="https://www.kenhub.com/es/videos/histologia-de-la-medula-osea" target="_blank" rel="noopener">kenhub.com</a></li>
+          <li>Instituto Nacional del Cáncer. (s. f.). Médula ósea. En <i>Diccionario de cáncer del NCI</i>. <a href="https://www.cancer.gov/espanol/publicaciones/diccionarios/diccionario-cancer/def/medula-osea" target="_blank" rel="noopener">cancer.gov</a></li>
+          <li>Clínica Universidad de Navarra. (s. f.). Médula espinal. En <i>Diccionario médico</i>. <a href="https://www.cun.es/diccionario-medico/terminos/medula-espinal" target="_blank" rel="noopener">cun.es</a></li>
+        </ul></div>
+      </div></details>
 
-      <details><summary><span class="qn">6</span>¿Qué es la médula ósea exactamente?</summary><div class="body">
-        <p>Es el tejido blando del interior de algunos huesos (cadera, esternón, vértebras, costillas). Contiene las <b>células madre hematopoyéticas</b>, que fabrican todas las células de la sangre.</p></div></details>
+      <!-- 2 · Enfermedades -->
+      <details><summary><span class="qn">2</span>¿Qué enfermedades pueden requerir un trasplante de médula ósea?</summary><div class="body">
+        <p>Hay una gran variedad de enfermedades que pueden requerir un trasplante de médula ósea, pero entre ellas destacan: <b>tumores, fallos medulares, enfermedades sanguíneas e inmunodeficiencias</b>. Aquí tienes información que te ayudará a comprender mejor la realidad de las personas a las que puedes salvar.</p>
 
-      <details><summary><span class="qn">7</span>¿Qué probabilidad hay de que me llamen para donar?</summary><div class="body">
-        <p>Baja, y por eso hacen falta tantos donantes. En el REDMO hay aproximadamente <b>una donación efectiva por cada 1.245 donantes registrados</b>.</p>
-        <p>Puede que te llamen en unos meses, dentro de muchos años o nunca. Cuantos más donantes haya, más fácil es que cada paciente encuentre al suyo.</p></div></details>
+        <h4>Tumores</h4>
+        <p>Los tumores se producen cuando las células de nuestro cuerpo se multiplican de forma descontrolada, y pueden ser benignos (no cancerosos) o malignos (cancerosos). Algunos tipos de cáncer afectan a la médula ósea, que es la encargada de producir las células de la sangre. Entre ellos destacan la leucemia, el linfoma y el mieloma múltiple. A menudo estas enfermedades necesitan un trasplante de médula ósea porque los tratamientos contra el cáncer pueden destruir las células madre encargadas de producir la sangre. Mediante el trasplante se introducen células madre sanas para recuperar la función medular.</p>
+        <ul>
+          <li><b>Leucemias:</b> se producen por un funcionamiento anormal de la médula que, a su vez, produce glóbulos blancos defectuosos. En estas patologías, el trasplante es la mejor opción si los pacientes tienen factores de alto riesgo, no responden a la quimioterapia o recaen. La leucemia mieloide aguda y la leucemia linfoblástica aguda son las que demandan trasplante medular con mayor frecuencia. Esta afección genera más del 50 % de las búsquedas de donantes compatibles en el Registro de Donantes de Médula Ósea.</li>
+          <li><b>Linfomas:</b> el cáncer se forma en el sistema linfático por el crecimiento descontrolado de los linfocitos. Representa cerca del 5 % de los cánceres y tiene una supervivencia global a 5 años del 72 %. Hay dos tipos: el más común es el linfoma no Hodgkin (90 %), y también está el linfoma de Hodgkin. Se pueden clasificar en indolentes (crecimiento lento) y agresivos (crecimiento rápido y descontrolado). Se tratan mediante inmunoterapia, quimioterapia y radioterapia. Recibir un trasplante de médula permite administrar dosis de quimioterapia altas en pacientes que recaen o no responden al tratamiento, buscando erradicar el tumor de forma más segura.</li>
+          <li><b>Mieloma múltiple:</b> la alteración está en las células plasmáticas de la médula ósea. Esto provoca que se formen tumores en muchos huesos del cuerpo y, conforme aumenta la cantidad de células de mieloma, la sangre se puede espesar y evitar que la médula ósea produzca suficientes células sanguíneas sanas.</li>
+        </ul>
 
-      <details><summary><span class="qn">8</span>¿Cómo me inscribo en el REDMO? (nacional e internacional)</summary><div class="body">
-        <p>El <b>REDMO</b> (Registro Español de Donantes de Médula Ósea) lo gestiona la Fundación Josep Carreras con el Ministerio de Sanidad y la ONT. En Madrid, te inscribes a través del <b>Centro de Transfusión de la Comunidad de Madrid</b>.</p>
-        <p>Una vez dentro, estás disponible para pacientes de todo el mundo: el REDMO está unido a la red internacional de registros (WMDA), con más de 40 millones de donantes.</p>
-        <p><b>Lo más fácil:</b> inscribirte el día de la Macrodonación en el campus.</p></div></details>
+        <h4>Fallos medulares</h4>
+        <p>Los fallos medulares (como la anemia aplásica grave o los síndromes mielodisplásicos) ocurren cuando la médula ósea deja de producir suficientes células sanguíneas sanas: glóbulos rojos, glóbulos blancos y plaquetas. El trasplante de médula ósea se requiere en estos casos porque es el único tratamiento capaz de reemplazar las células madre dañadas o agotadas por otras sanas de un donante compatible. Su importancia es vital, ya que sin esta intervención el paciente queda expuesto a anemias severas, hemorragias incontrolables e infecciones mortales debido a la falta de defensas. Al restaurar la fabricación de sangre, el trasplante no solo mejora los síntomas, sino que ofrece una posibilidad real de curación definitiva y supervivencia a largo plazo.</p>
+        <ul>
+          <li><b>Anemia aplásica:</b> enfermedad en la que la médula ósea deja de producir suficientes células sanguíneas. El trasplante permite sustituir las células madre dañadas por otras sanas y recuperar la producción de sangre.</li>
+          <li><b>Síndrome mielodisplásico:</b> conjunto de enfermedades en las que la médula ósea produce células sanguíneas anormales que no funcionan correctamente. En los casos más graves, el trasplante permite sustituir la médula enferma por una sana y recuperar la producción de células sanguíneas normales.</li>
+        </ul>
 
-      <details><summary><span class="qn">9</span>¿Cómo se hace una campaña de difusión como esta?</summary><div class="body">
-        <p>Esta campaña la han creado estudiantes de Biotecnología, Biomedicina, Enfermería y Técnico de Laboratorio de la UAX dentro del U-Lab, junto al Centro de Transfusión de Madrid y Equipo Médula: cartelería, vídeos, podcast, charlas en aulas y esta web, a la que se llega por QR.</p></div></details>
+        <h4>Enfermedades sanguíneas</h4>
+        <p>Las enfermedades sanguíneas se deben a una alteración en la producción de células sanguíneas. En algunos casos, el trasplante de médula ósea permite sustituir las células enfermas por células madre sanas. Un ejemplo es la <b>talasemia mayor</b>, que afecta a la producción de hemoglobina, la proteína encargada de transportar oxígeno en la sangre. Provoca anemia grave y puede requerir transfusiones frecuentes. El trasplante permite sustituir las células madre defectuosas por otras sanas para conseguir una producción normal de glóbulos rojos.</p>
+
+        <h4>Inmunodeficiencias</h4>
+        <ul>
+          <li><b>Inmunodeficiencias combinadas graves:</b> causadas por un trastorno genético raro que impide el desarrollo y funcionamiento normal de las células inmunitarias, como los linfocitos T y B. Dejan a los bebés indefensos frente a infecciones graves y resultan mortales en los primeros 2 años de vida sin tratamiento. El trasplante de médula ósea permite restaurar el sistema inmunitario, con más de un 90 % de supervivencia si se realiza a tiempo.</li>
+          <li><b>Inmunodeficiencias primarias (IDP):</b> grupo de más de 450 enfermedades genéticas en las que una parte del sistema inmunitario no se desarrolla o no funciona bien desde el nacimiento. El trasplante puede <b>curar</b> muchas de estas inmunodeficiencias, porque sustituye las células madre defectuosas de la médula por otras sanas capaces de generar un sistema inmune funcional.</li>
+        </ul>
+
+        <div class="biblio"><b>Bibliografía</b><ul>
+          <li>Hospital Universitario Fundación Jiménez Díaz. (s. f.). ¿Qué enfermedades pueden requerir un trasplante de progenitores hematopoyéticos? <a href="https://www.fjd.es/es/cartera-servicios/hematologia-hemoterapia/subespecialidades-unidades/unidad-trasplante-progenitores-hematopoyeticos-terapia-celu/enfermedades-pueden-requerir-trasplante-progenitores-hemato" target="_blank" rel="noopener">fjd.es</a></li>
+          <li>Jamil, A. y Mukkamalla, S. K. R. (2023). Lymphoma. En <i>StatPearls</i>. StatPearls Publishing. <a href="https://www.ncbi.nlm.nih.gov/books/NBK560826/" target="_blank" rel="noopener">ncbi.nlm.nih.gov</a></li>
+          <li>American Cancer Society. (28 de febrero de 2025). Trasplante de células madre para el mieloma múltiple. <a href="https://www.cancer.org/es/cancer/tipos/mieloma-multiple/tratamiento/trasplante-de-celulas-madre.html" target="_blank" rel="noopener">cancer.org</a></li>
+          <li>Cima Universidad de Navarra. (s. f.). Investigación en mieloma múltiple. <a href="https://cima.cun.es/enfermedades/cancer/mieloma-multiple-investigacion" target="_blank" rel="noopener">cima.cun.es</a></li>
+          <li>National Institute of Allergy and Infectious Diseases. (s. f.). Severe combined immunodeficiency (SCID). U.S. Department of Health and Human Services, National Institutes of Health. <a href="https://www.niaid.nih.gov/diseases-conditions/severe-combined-immunodeficiency-scid" target="_blank" rel="noopener">niaid.nih.gov</a></li>
+          <li>Fundación Josep Carreras contra la Leucemia. (2025). <i>Memoria REDMO 2024: Historias de conexión, viajes de esperanza</i>. <a href="https://fcarreras.org/wp-content/uploads/2025/07/Memoria-resumida-REDMO-2024_cast.pdf" target="_blank" rel="noopener">fcarreras.org</a></li>
+          <li>Fundación Josep Carreras contra la Leucemia. (2023, septiembre). <i>La aplasia medular</i>. <a href="https://fcarreras.org/wp-content/uploads/2023/10/APLASIA-MEDULAR.pdf" target="_blank" rel="noopener">fcarreras.org</a></li>
+          <li>Biblioteca Nacional de Medicina. (2023, 31 de julio). Trasplante de médula ósea. MedlinePlus. <a href="https://medlineplus.gov/spanish/bonemarrowtransplantation.html" target="_blank" rel="noopener">medlineplus.gov</a></li>
+          <li>Instituto Nacional del Cáncer. (2023, 5 de octubre). Trasplantes de células madre en el tratamiento del cáncer. Institutos Nacionales de la Salud. <a href="https://www.cancer.gov/espanol/cancer/tratamiento/tipos/trasplante-de-celulas-madre" target="_blank" rel="noopener">cancer.gov</a></li>
+          <li>Vargas, A. <i>Enfermedades hematológicas y su tratamiento</i>.</li>
+          <li>Unidos... Asociación Pro Trasplante de Médula Ósea Francisco Casares Cortina. (s. f.). Enfermedades hematológicas y su tratamiento. Academia.edu. <a href="https://www.academia.edu/9066676/Enfermedades_hematol%C3%B3gicas_y_su_tratamiento" target="_blank" rel="noopener">academia.edu</a></li>
+        </ul></div>
+      </div></details>
+
+      <!-- 3 · HLA -->
+      <details><summary><span class="qn">3</span>¿Qué pruebas de histocompatibilidad se realizan? (HLA)</summary><div class="body">
+        <h4>01 · ¿Qué son las pruebas de histocompatibilidad?</h4>
+        <p>Las pruebas de histocompatibilidad son análisis de laboratorio que permiten comprobar si un donante y un receptor son compatibles para realizar un trasplante. Para ello, se estudian los antígenos HLA y los posibles anticuerpos del receptor contra el donante, con el fin de elegir la mayor compatibilidad posible y reducir el riesgo de rechazo del trasplante.</p>
+        <ul>
+          <li><b>Tipaje HLA:</b> compara los antígenos HLA del donante y del receptor para saber su grado de compatibilidad.</li>
+          <li><b>Detección de anticuerpos anti-HLA:</b> comprueba si el receptor tiene anticuerpos que podrían atacar a las células del donante.</li>
+          <li><b>Prueba cruzada (crossmatch):</b> pone en contacto el suero del receptor con células del donante para comprobar si los anticuerpos del receptor actúan contra ellas.</li>
+          <li>También se comprueba la compatibilidad del <b>grupo sanguíneo ABO</b> como parte de la evaluación pretrasplante.</li>
+        </ul>
+
+        <h4>02 · ¿Qué es el sistema HLA?</h4>
+        <p>El sistema HLA (<i>Human Leukocyte Antigen</i> o antígenos leucocitarios humanos) es un conjunto de moléculas presentes en la superficie de las células que permiten al sistema inmunitario distinguir lo propio de lo extraño. Su función principal es presentar antígenos a los linfocitos T para activar la respuesta inmunitaria. Existen dos clases principales:</p>
+        <ul>
+          <li><b>HLA de clase I (A, B y C):</b> presentes en casi todas las células nucleadas. Presentan antígenos a los linfocitos T CD8+ (citotóxicos).</li>
+          <li><b>HLA de clase II (DP, DQ y DR):</b> presentes principalmente en las células presentadoras de antígenos, como macrófagos, células dendríticas y linfocitos B. Presentan antígenos a los linfocitos T CD4+ (colaboradores).</li>
+        </ul>
+        <p><b>Importancia en los trasplantes:</b> si los HLA del donante son diferentes a los del receptor, el sistema inmunitario puede reconocerlos como extraños y provocar el rechazo del trasplante.</p>
+
+        <h4>03 · ¿Por qué es tan importante que el HLA sea compatible?</h4>
+        <p>La compatibilidad del HLA es muy importante porque determina, en gran medida, cómo reconoce nuestro sistema inmunitario las células propias y las que proceden de otra persona. Es especialmente importante en los trasplantes de órganos, médula ósea y células madre, porque el HLA influye en que el organismo del receptor acepte o rechace el tejido trasplantado. Cuando una persona recibe células o tejidos de otra, su sistema inmunitario puede reconocer los HLA del donante como extraños. Esto puede provocar:</p>
+        <ul>
+          <li><b>Rechazo del trasplante:</b> el sistema inmunitario del receptor ataca las células del donante porque identifica sus HLA como diferentes.</li>
+          <li><b>Enfermedad injerto contra huésped (EICH):</b> especialmente en trasplantes de médula ósea. En este caso ocurre lo contrario: los linfocitos del donante reconocen los tejidos del receptor como extraños y los atacan.</li>
+          <li><b>Mayor riesgo de complicaciones:</b> una incompatibilidad importante puede aumentar el riesgo de rechazo, complicaciones inmunológicas y pérdida del injerto.</li>
+        </ul>
+        <p>Una mayor compatibilidad HLA permite disminuir el riesgo de rechazo, aumentar la supervivencia del órgano trasplantado y reducir el riesgo de complicaciones inmunológicas. Sin embargo, aunque exista una elevada compatibilidad, generalmente es necesario administrar fármacos inmunosupresores en los trasplantes de órganos.</p>
+
+        <h4>04 · ¿Compatibilidad HLA significa tener el mismo grupo sanguíneo?</h4>
+        <p>No, son dos sistemas biológicos distintos, es decir, dos formas distintas de identificar características de nuestras células. El <b>grupo sanguíneo</b> se basa principalmente en la presencia o ausencia de determinados antígenos en la superficie de los glóbulos rojos, y es fundamental para la compatibilidad en las transfusiones sanguíneas. Los principales son A, B, AB y O, cada uno de ellos positivo o negativo en función del Rh.</p>
+        <p>Por otra parte, el <b>sistema HLA</b> es un conjunto de proteínas en la superficie de muchas células del organismo que ayudan al sistema inmunitario a reconocer qué células pertenecen al propio organismo y cuáles son extrañas; se utiliza para valorar la compatibilidad entre donante y receptor en los trasplantes. Por ello, dos personas pueden tener el mismo grupo sanguíneo y ser incompatibles a nivel HLA o, al contrario, tener una compatibilidad muy alta a nivel HLA y tener distinto grupo sanguíneo.</p>
+
+        <h4>05 · ¿Cómo se hereda el HLA de padres a hijos?</h4>
+        <p>La herencia del sistema HLA de padres a hijos funciona mediante la transmisión en bloque de <b>haplotipos</b>: cada hijo recibe exactamente la mitad de su información genética del padre y la otra mitad de la madre. Los genes que codifican las proteínas HLA se encuentran muy próximos entre sí en el brazo corto del <b>cromosoma 6</b>. Debido a esta cercanía física, casi nunca se separan durante la formación de los gametos (óvulos y espermatozoides), sino que se heredan como un bloque completo (haplotipo) de cada progenitor y se expresan de forma codominante en las células del hijo.</p>
+        <p>Para visualizar las probabilidades, si llamamos A y B a los dos haplotipos del padre, y C y D a los de la madre, un hijo solo puede heredar una de estas cuatro combinaciones posibles, cada una con un 25 % de probabilidad: AC, AD, BC o BD.</p>
+        <p>Entre dos hermanos de los mismos padres existe un <b>25 %</b> de probabilidad de que sean 100 % idénticos (al haber heredado exactamente los mismos haplotipos de ambos progenitores), un <b>50 %</b> de que compartan solo la mitad y un <b>25 %</b> de que no compartan ningún haplotipo.</p>
+
+        <h4>06 · ¿Cómo se conoce el HLA de un posible donante?</h4>
+        <p>Para conocer el HLA de una persona se recoge una muestra de sangre del posible donante, se manda al laboratorio y se lleva a cabo un <b>tipaje HLA</b> (tipificación HLA). Esta técnica de laboratorio permite analizar e identificar las variantes de los genes y proteínas HLA mediante técnicas moleculares o de secuenciación. Una vez obtenidos los resultados, se compara el perfil HLA del posible donante con el del receptor para comprobar si existe histocompatibilidad. El estudio suele tardar de 1 a 2 semanas.</p>
+
+        <h4>07 · ¿Qué genes se comparan?</h4>
+        <p>De cara a un posible trasplante de médula ósea, se comparan principalmente cinco genes:</p>
+        <ul>
+          <li><b>HLA-A:</b> ayuda al sistema inmunitario a reconocer células infectadas o alteradas.</li>
+          <li><b>HLA-B:</b> permite detectar células infectadas por virus y otras células anormales.</li>
+          <li><b>HLA-C:</b> participa en el reconocimiento de células alteradas y regula la actividad de las defensas.</li>
+          <li><b>HLA-DRB1:</b> ayuda a activar las defensas al presentar fragmentos de proteínas extrañas.</li>
+          <li><b>HLA-DQB1:</b> colabora en el reconocimiento de sustancias extrañas para activar la respuesta inmunitaria.</li>
+        </ul>
+        <p>De cada uno de estos genes se hereda una copia de la madre y otra del padre, por lo que habitualmente se estudian diez variantes (alelos) en total. Cuanto mayor sea la compatibilidad entre el donante y el receptor, generalmente menor será el riesgo de que aparezcan complicaciones inmunológicas postrasplante (aunque no garantiza totalmente su ausencia).</p>
+        <p>Dependiendo del protocolo y de las características del trasplante, no siempre se estudian únicamente estos cinco genes. Las recomendaciones actuales también contemplan otros, como HLA-DPB1 (ayuda al sistema inmunitario a reconocer sustancias extrañas y activar las defensas), cuya compatibilidad puede influir en la selección del donante más adecuado.</p>
+
+        <h4>08 · ¿Qué pasa si me apunto al registro y no encuentran un paciente compatible?</h4>
+        <p>No pasa nada; de hecho, es lo más probable. A partir de ese momento quedarás inscrito como donante de médula en el Registro Español de Donantes de Médula Ósea (REDMO). Es muy importante estar informado y concienciado, porque se trata de un compromiso a largo plazo. Si algún día resultaras compatible con un paciente, aunque haya pasado mucho tiempo desde que te registraste, pocas veces en la vida serás más necesario. La vida de esa persona podría depender de ti.</p>
+
+        <div class="biblio"><b>Bibliografía</b><ul>
+          <li>Spierings, E., Madrigal, A. y Fleischhauer, K. (2024). Histocompatibility. En A. Sureda et al. (Eds.), <i>The EBMT Handbook: Hematopoietic Cell Transplantation and Cellular Therapies</i> (8.ª ed., pp. 73–84). Springer.</li>
+          <li>Arrieta-Bolaños, E., Lima, A. C. M., Andreani, M., De Santis, D., Malard, F., Mayor, N. P., … Ruggeri, A. (2026). HLA matching in contemporary haematopoietic cell transplantation: Recommendations from the EBMT Practice Harmonisation and Guidelines Committee. <i>Bone Marrow Transplantation, 61</i>(8), 1015–1023.</li>
+          <li>Jimenez Jimenez, A. M., Spellman, S. R., Politikos, I., McCurdy, S. R., Devine, S. M., … Shaffer, B. C. (2025). Allogeneic Hematopoietic Cell Donor Selection: Contemporary Guidelines from the NMDP/CIBMTR. <i>Transplantation and Cellular Therapy, 31</i>(12), 973–988.</li>
+          <li>Khaddour, K., Hana, C. K. y Mewawalla, P. (2023). Hematopoietic Stem Cell Transplantation. En <i>StatPearls</i>. StatPearls Publishing.</li>
+          <li>Mayor, N. P. y Marsh, S. G. E. (2024). HLA typing: A review of methodologies and clinical impact on haematopoietic cell transplantation. <i>Best Practice &amp; Research Clinical Haematology, 37</i>(2), 101562. <a href="https://doi.org/10.1016/j.beha.2024.101562" target="_blank" rel="noopener">doi.org/10.1016/j.beha.2024.101562</a></li>
+        </ul></div>
+      </div></details>
+
+      <!-- 4 · REDMO -->
+      <details><summary><span class="qn">4</span>¿Cómo me inscribo como donante en el REDMO?</summary><div class="body">
+        <h4>Requisitos y condiciones para inscribirse</h4>
+        <p>Para inscribirse como posible donante en el registro español (REDMO) es necesario cumplir una serie de requisitos básicos que garantizan tanto la eficacia clínica del trasplante como la seguridad del donante. En cuanto a la edad, se debe tener <b>entre 18 y 40 años</b> en el momento de la inscripción y, una vez dado de alta, se permanece activo en la base de datos <b>hasta cumplir los 60 años</b>. Además, se exige <b>pesar más de 50 kg</b>, tener un <b>índice de masa corporal (IMC) entre 20 y 35</b> y presentar un <b>buen estado de salud general</b>. Por ejemplo, quedan excluidas de forma permanente las personas que hayan sufrido un ictus o presenten enfermedades graves o transmisibles importantes; si esto ocurre después de haberse inscrito en el registro, deben comunicarlo para tramitar su baja y garantizar así su propia seguridad y la de la persona que pueda recibir la donación de médula.</p>
+        <p>Por otro lado, hay situaciones temporales que conviene tener en cuenta. Si la persona interesada se ha hecho un tatuaje o un piercing, o está en periodo de lactancia, puede inscribirse en el registro, aunque si surge una compatibilidad se aplican plazos o pausas médicas (como esperar 4 meses tras el tatuaje o piercing, o pausar la lactancia durante el proceso). Durante el embarazo, sin embargo, no se puede donar.</p>
+        <p>Por último, inscribirse es <b>gratuito, anónimo y altruista</b>, y no significa donar en el acto ni obliga a hacerlo si surge una compatibilidad, ya que la donación es voluntaria y el consentimiento puede revocarse antes de la extracción. Se trata de quedar disponible por si algún día se es compatible con un paciente.</p>
+
+        <h4>Donación de médula en España</h4>
+        <p>La persona interesada solicita una cita o acude al centro de referencia de donantes de su comunidad autónoma, donde recibe información detallada sobre el proceso de inscripción y los requisitos necesarios para formar parte del Registro Español de Donantes de Médula Ósea (REDMO). Durante esta primera visita, el personal sanitario explica en qué consiste la donación, resuelve las posibles dudas e informa sobre el compromiso adquirido al permanecer inscrito en el registro.</p>
+        <p>A continuación, se rellena el documento de inscripción con los datos personales y de contacto, y se lee y firma el consentimiento informado. Luego, el personal sanitario obtiene una pequeña muestra de sangre (no es necesario ir en ayunas). Este sencillo procedimiento no supone una obligación de realizar una donación de médula ósea en ese momento.</p>
+        <p>Cuando ya se ha extraído la muestra, el laboratorio lleva a cabo un análisis genético que identifica unas proteínas específicas en la superficie de las células (HLA, antígenos leucocitarios humanos) para determinar la compatibilidad del donante con posibles receptores. Posteriormente, sus datos se dan de alta en el REDMO. Tras recibir la confirmación del registro, contactarán al donante si aparece un paciente compatible con su perfil, para realizar una revisión médica y programar la donación.</p>
+
+        <h4>Centros habilitados para la inscripción y la donación</h4>
+        <p>Las personas que quieran hacerse donantes pueden inscribirse en los centros autorizados de las distintas comunidades autónomas. Estos centros suelen ser hospitales, centros de transfusión sanguínea y unidades especializadas en donación.</p>
+        <p>En la Comunidad de Madrid, uno de los principales centros de referencia es el Centro de Transfusión de la Comunidad de Madrid, que participa en la información, captación y registro de nuevos donantes. También se puede obtener información en hospitales y centros sanitarios colaboradores. Los principales centros son:</p>
+        <ul>
+          <li>Centro de Transfusión de la Comunidad de Madrid, en Vicálvaro.</li>
+          <li>Hospital Universitario La Paz.</li>
+          <li>Hospital Clínico San Carlos.</li>
+          <li>Hospital Gregorio Marañón.</li>
+          <li>Hospital 12 de Octubre.</li>
+          <li>Hospital Ramón y Cajal.</li>
+        </ul>
+        <p>Para conocer los centros disponibles en cada provincia o comunidad autónoma, se puede consultar la web de la Fundación Josep Carreras: <a href="https://fcarreras.org" target="_blank" rel="noopener">fcarreras.org</a>.</p>
+
+        <h4>Donación de médula en otros países</h4>
+        <p>El proceso de inscripción de donantes de médula ósea y progenitores hematopoyéticos presenta diferencias entre países, aunque todos comparten un objetivo: disponer de un registro nacional conectado con los registros internacionales para localizar donantes compatibles. En general, existen dos grandes modelos: el <b>modelo presencial</b> y el <b>modelo de inscripción a distancia</b>. En el primero, el candidato acude a un centro de donación, recibe información, firma el consentimiento y proporciona una muestra de sangre. En el segundo, el candidato realiza una preinscripción por internet, recibe un kit en su domicilio, obtiene una muestra de saliva mediante un frotis bucal y la envía al laboratorio.</p>
+        <div class="tbl"><table>
+          <tr><th>País</th><th>Sistema de inscripción</th><th>Muestra</th></tr>
+          <tr><td>Alemania</td><td>DKMS</td><td>Saliva</td></tr>
+          <tr><td>Reino Unido</td><td>Anthony Nolan, NHS y DKMS</td><td>Saliva o sangre</td></tr>
+          <tr><td>Estados Unidos</td><td>NMDP</td><td>Saliva</td></tr>
+          <tr><td>Canadá</td><td>Canadian Blood Services</td><td>Saliva</td></tr>
+          <tr><td>Australia</td><td>Stem Cell Donors Australia</td><td>Sangre</td></tr>
+          <tr><td>España</td><td>REDMO</td><td>Sangre</td></tr>
+        </table></div>
+        <ul>
+          <li><b>Alemania (DKMS):</b> destaca por el desarrollo de un sistema de inscripción domiciliaria. El registro se hace mediante un formulario online; después se envía un kit de toma de muestra al domicilio, se recogen células de la mucosa bucal con hisopos y la muestra llega al laboratorio, donde se analiza y se incorpora al registro internacional. DKMS utiliza técnicas de tipaje HLA de alta resolución y tecnologías de secuenciación de nueva generación.</li>
+          <li><b>Reino Unido (modelo mixto: Anthony Nolan, NHS y DKMS):</b> en Anthony Nolan, la inscripción se realiza mediante un kit de frotis bucal. En el registro del NHS, la incorporación puede hacerse a través de la donación de sangre, con estudio de histocompatibilidad. Los diferentes registros comparten información de compatibilidad para facilitar las búsquedas de donantes.</li>
+          <li><b>Estados Unidos (NMDP):</b> utiliza un procedimiento de inscripción digital: cuestionario de elegibilidad, registro de los datos personales, envío de un kit gratuito al domicilio, recogida de muestra mediante frotis bucal, análisis de las características HLA e incorporación a la base de datos. El sistema facilita que los profesionales sanitarios busquen donantes compatibles dentro de una red internacional.</li>
+          <li><b>Canadá (Canadian Blood Services):</b> utiliza un sistema automatizado: cuestionario inicial de salud, creación de un perfil electrónico, firma del consentimiento informado, envío del kit de frotis bucal, recepción y análisis de la muestra, y comunicación al donante cuando su perfil está disponible para búsquedas. Además, dispone de un sistema de actualización de los datos personales y de contacto del donante.</li>
+          <li><b>Australia (Stem Cell Donors Australia):</b> integra la captación de donantes de progenitores hematopoyéticos con los centros de donación de sangre. Actualmente, el registro se lleva a cabo principalmente cuando la persona acude a donar sangre a un centro Lifeblood, donde se obtiene una muestra para estudiar las características HLA y otros parámetros relevantes.</li>
+        </ul>
+      </div></details>
+
+      <!-- 5 · Tipos de donación -->
+      <details><summary><span class="qn">5</span>¿Cuáles son los tipos de donación de médula ósea? ¿Duele?</summary><div class="body">
+        <h4>1. ¿Qué son las células madre hematopoyéticas?</h4>
+        <p>Son células inmaduras que se localizan en la médula y que son fundamentales para mantener la producción continua de sangre. Son capaces de autorrenovarse y diferenciarse para producir todos los tipos de células sanguíneas.</p>
+
+        <h4>2. Donación de progenitores hematopoyéticos de sangre periférica</h4>
+        <p><b>2.1. ¿En qué consiste?</b> Es un procedimiento mediante el cual se obtienen células madre hematopoyéticas presentes en la sangre del donante. Estas células se encargan de producir los diferentes componentes de la sangre: glóbulos rojos, glóbulos blancos y plaquetas. A diferencia de la extracción directa de médula ósea, en este procedimiento no es necesario realizar ninguna punción en los huesos ni utilizar anestesia general.</p>
+        <p>Para poder recoger estas células, primero es necesario conseguir que salgan de la médula ósea y pasen a la sangre circulante. Esto se consigue mediante la administración de unos medicamentos llamados factores de crecimiento hematopoyético (G-CSF). Una vez que existe una cantidad suficiente de células madre en la sangre periférica, se realiza una técnica denominada aféresis, mediante la cual se extraen y separan las células progenitoras hematopoyéticas y se devuelve al donante el resto de los componentes sanguíneos.</p>
+        <p><b>2.2. Preparación del donante.</b> Antes de la donación, el donante se somete a una valoración médica completa para comprobar que su estado de salud es adecuado y que el procedimiento puede realizarse con seguridad. Esta preparación incluye:</p>
+        <ul>
+          <li><b>Revisión médica:</b> se valoran los antecedentes personales y el estado general de salud del donante.</li>
+          <li><b>Analítica sanguínea:</b> se comprueban los parámetros hematológicos y se descartan enfermedades infecciosas transmisibles.</li>
+          <li><b>Pruebas complementarias:</b> se puede realizar un electrocardiograma y otras pruebas necesarias según la valoración médica.</li>
+          <li><b>Consentimiento informado:</b> el donante recibe información detallada sobre el procedimiento, sus posibles efectos secundarios y las molestias que pueden aparecer, y después firma el consentimiento informado.</li>
+        </ul>
+        <p>Una vez completada esta valoración y confirmado que el donante puede realizar la donación, se inicia la administración de factores de crecimiento hematopoyético durante los días previos a la extracción.</p>
+        <p><b>2.3. Factores de crecimiento (G-CSF).</b> El G-CSF (factor estimulante de colonias de granulocitos) es una proteína que estimula la producción y liberación de células hematopoyéticas desde la médula ósea hacia la sangre periférica. Se administra mediante inyecciones subcutáneas, generalmente en el abdomen o en el brazo, durante aproximadamente 4-5 días antes de la donación. Su principal función es aumentar temporalmente la cantidad de progenitores hematopoyéticos circulantes en la sangre, facilitando así su recogida mediante aféresis.</p>
+        <p><b>Efectos secundarios:</b> la administración de G-CSF puede producir algunas molestias. El efecto secundario más frecuente es el dolor generalizado de huesos y músculos, que puede acompañarse de cansancio y síntomas similares a los de un proceso gripal. Estas molestias suelen ser temporales y pueden aliviarse con analgésicos pautados por el equipo sanitario. Es importante destacar que buena parte de las molestias de este tipo de donación aparece durante los días de administración del factor de crecimiento, y no necesariamente durante la extracción de las células.</p>
+        <p><b>2.4. Movilización de células madre desde la médula ósea a la sangre.</b> En condiciones normales, las células madre hematopoyéticas se encuentran principalmente en el interior de la médula ósea. Para obtenerlas mediante sangre periférica, es necesario que se desplacen desde la médula ósea hasta la circulación sanguínea; este proceso recibe el nombre de movilización de progenitores hematopoyéticos, y se consigue con la administración de G-CSF durante los 4-5 días previos a la donación. Cuando se alcanza una cantidad suficiente de estas células, se realiza la extracción mediante aféresis:</p>
+        <ol>
+          <li>Se canaliza una vena del donante, habitualmente en cada brazo.</li>
+          <li>La sangre sale por una de las vías y pasa a través de una máquina separadora de células.</li>
+          <li>La máquina recoge las células progenitoras hematopoyéticas necesarias para el trasplante.</li>
+          <li>El resto de los componentes sanguíneos se devuelve al donante a través de la otra vía.</li>
+        </ol>
+        <p>El procedimiento suele durar entre 3 y 4 horas y se realiza habitualmente de forma ambulatoria. En algunos casos puede ser necesario repetir la aféresis al día siguiente si no se ha recogido una cantidad suficiente de células. Durante la extracción pueden aparecer hormigueos o calambres transitorios, relacionados con el citrato que se utiliza para evitar que la sangre coagule dentro de la máquina, así como pequeñas molestias o hematomas en las zonas de punción.</p>
+
+        <h4>3. Proceso de aféresis</h4>
+        <p><b>3.1. ¿Qué es la aféresis?</b> Es un procedimiento médico que permite separar y recoger determinados componentes de la sangre, mientras que el resto se devuelve al organismo del donante o paciente. En el caso de las células madre hematopoyéticas, se utiliza para obtener células madre de la sangre periférica, que después pueden emplearse en trasplantes para tratar enfermedades como leucemias, linfomas y otros trastornos hematológicos.</p>
+        <p><b>3.2. ¿Cómo se realiza?</b> Antes de la aféresis, el donante suele recibir durante varios días un tratamiento con factores de crecimiento (G-CSF) para estimular la producción y movilización de células madre desde la médula ósea hacia la sangre periférica. Después:</p>
+        <ol>
+          <li>Se comprueba la identidad de la persona y se revisan sus constantes vitales y análisis sanguíneos.</li>
+          <li>Se canalizan las vías venosas necesarias.</li>
+          <li>La sangre pasa a través de un circuito cerrado conectado a una máquina de aféresis.</li>
+          <li>La máquina separa los componentes sanguíneos y recoge las células madre.</li>
+          <li>El resto de los componentes sanguíneos se devuelve a la persona.</li>
+          <li>Al finalizar, se retira el acceso venoso y se comprueba su estado general.</li>
+        </ol>
+        <p><b>3.3. Vías de acceso venoso.</b> Para realizar la aféresis se necesitan accesos venosos que permitan extraer y devolver la sangre de forma continua. Existen dos posibilidades:</p>
+        <ul>
+          <li><b>Vías venosas periféricas:</b> se utilizan dos vías, generalmente en ambos brazos. Una extrae la sangre y la otra devuelve los componentes sanguíneos.</li>
+          <li><b>Vía venosa central:</b> se utiliza cuando las venas periféricas no tienen suficiente calibre o calidad. Puede emplearse un catéter venoso central de doble luz.</li>
+        </ul>
+        <p>La elección depende de las características de la persona y del flujo sanguíneo necesario.</p>
+        <p><b>3.4. Funcionamiento de la máquina de aféresis.</b> Funciona mediante un sistema de centrifugación que separa los componentes de la sangre según su densidad. Sus principales funciones son: extraer la sangre; mezclarla con un anticoagulante, generalmente citrato, para evitar que coagule; separar los componentes sanguíneos mediante centrifugación; identificar y recoger la capa donde se encuentran las células madre (capa leucocitaria); y devolver al organismo los glóbulos rojos, el plasma y otros componentes que no se necesitan. El proceso es continuo y se controla mediante un sistema automatizado.</p>
+        <p><b>3.5. Recogida y conservación de las células madre.</b> Una vez recogidas, las células madre se almacenan en bolsas específicas y se envían al laboratorio para comprobar la cantidad de células madre obtenidas (CD34+), la viabilidad celular y la calidad y esterilidad de la muestra. Si no se van a utilizar inmediatamente, se añade un crioprotector, generalmente DMSO, que protege las células durante la congelación. Se conservan mediante criopreservación a temperaturas muy bajas, habitualmente en nitrógeno líquido o en su fase de vapor, alrededor de −196 °C, hasta el momento del trasplante, cuando se descongelan y se administran al paciente.</p>
+
+        <h4>4. Donación directa de médula ósea</h4>
+        <p><b>4.1. ¿En qué consiste?</b> Es un procedimiento mediante el cual se obtiene médula ósea del donante para conseguir células madre hematopoyéticas, también llamadas progenitores hematopoyéticos, encargadas de producir los diferentes componentes de la sangre: glóbulos rojos, glóbulos blancos y plaquetas. La extracción se realiza mediante aspiraciones directamente de las <b>crestas ilíacas posteriores</b>, unas prominencias óseas situadas en la parte posterior de la pelvis, a ambos lados de la zona lumbar. Es importante destacar que <b>la médula ósea no se extrae de la columna vertebral ni de la médula espinal</b>.</p>
+        <p><b>4.2. Preparación del donante.</b> Antes de la extracción, el donante se somete a una valoración médica para comprobar que se encuentra en condiciones adecuadas para la intervención y la anestesia:</p>
+        <ul>
+          <li><b>Revisión médica:</b> valoración general del estado de salud del donante.</li>
+          <li><b>Pruebas complementarias:</b> análisis de sangre, electrocardiograma y, según el protocolo, radiografía de tórax y otras pruebas necesarias.</li>
+          <li><b>Autotransfusión:</b> en algunos protocolos se realizan una o dos extracciones de sangre días antes de la intervención. Esta sangre se conserva para poder administrársela al propio donante durante o después del procedimiento, si está indicado.</li>
+          <li><b>Valoración anestésica:</b> el equipo médico determina qué tipo de anestesia es más adecuado para el donante.</li>
+          <li><b>Consentimiento informado:</b> el donante recibe información sobre el procedimiento y firma la autorización correspondiente.</li>
+        </ul>
+        <p><b>4.3. ¿Cómo se realiza la extracción?</b> Se lleva a cabo en un quirófano, siguiendo las medidas de asepsia y seguridad propias de una intervención quirúrgica:</p>
+        <ol>
+          <li><b>Anestesia:</b> se administra anestesia general o epidural, según la valoración del equipo médico y las características del donante.</li>
+          <li><b>Colocación del donante:</b> habitualmente boca abajo (decúbito prono), para permitir el acceso a las crestas ilíacas posteriores.</li>
+          <li><b>Preparación del campo quirúrgico:</b> limpieza y desinfección de la piel de la zona de extracción y colocación del campo estéril.</li>
+          <li><b>Punción y aspiración:</b> se introducen agujas especiales a través de la piel hasta alcanzar las crestas ilíacas posteriores y, mediante aspiraciones repetidas con jeringas, se obtiene sangre medular que contiene los progenitores hematopoyéticos.</li>
+          <li><b>Recogida de la muestra:</b> el material obtenido se deposita en bolsas específicas con anticoagulante, como heparina, y medios de conservación para mantener la viabilidad de las células.</li>
+          <li><b>Finalización:</b> se retiran las agujas, se comprueba la zona de punción y se coloca un apósito estéril.</li>
+        </ol>
+        <p>La intervención suele durar aproximadamente entre una y dos horas, dependiendo de la cantidad de médula ósea necesaria.</p>
+
+        <h4>5. ¿Es doloroso el proceso de donación de médula ósea?</h4>
+        <p>El proceso de donación puede estar acompañado de ciertas molestias o dolor, que difieren en función del tipo de donación (extracción directa o sangre periférica).</p>
+        <p>Los donantes de <b>sangre periférica</b> reciben inyecciones de G-CSF durante unos 5 días antes de la donación. Durante ese periodo pueden desarrollar algunos síntomas: el dolor óseo es uno de los más frecuentes, y también pueden aparecer molestias musculares, dolor de cabeza o cansancio. Los donantes de extracción directa de médula ósea normalmente no precisan de este tratamiento.</p>
+        <p>Durante el procedimiento también hay diferencias. En la <b>extracción directa</b> se emplea anestesia general o epidural, por lo que el donante no siente dolor durante el proceso. En la <b>sangre periférica</b> el donante está despierto durante la aféresis, y pueden aparecer molestias en la zona de las agujas, hormigueos (por ejemplo, en la boca o en las manos) o calambres musculares, debidos a que el anticoagulante que se utiliza baja temporalmente el nivel de calcio en sangre.</p>
+        <p>Después, los donantes de médula por extracción directa pueden sentir dolor en la zona de las caderas y la parte baja de la espalda (donde se extrae la médula), hematomas, cansancio, dolor de garganta (por la intubación de la anestesia) y molestias al andar o al sentarse. En los donantes de sangre periférica pueden aparecer dolores óseos o musculares y cansancio, aunque suelen remitir rápidamente al terminar el tratamiento con G-CSF. Normalmente, los donantes de sangre periférica se recuperan más rápido que los de extracción directa.</p>
+        <p><b>En conclusión:</b> puede haber dolor, pero las molestias son temporales y se controlan con la atención médica y los analgésicos adecuados. La principal diferencia es que en la sangre periférica hay más molestias antes de la extracción, mientras que en la extracción directa suele haber más dolor después de la intervención.</p>
+
+        <div class="biblio"><b>Bibliografía</b><ul>
+          <li>Siddiq, S., et al. (2009). Bone marrow harvest versus peripheral stem cell collection for haemopoietic stem cell donation in healthy donors. <i>Cochrane Database of Systematic Reviews</i>.</li>
+          <li>Pulsipher, M. A., et al. (2013). Acute toxicities of unrelated bone marrow versus peripheral blood stem cell donation: results of a prospective trial from the National Marrow Donor Program. <i>Blood</i>.</li>
+          <li>Supportive Care of Hematopoietic Stem Cell Donors. (2024).</li>
+          <li>Recovery of Unrelated Donors of Peripheral Blood Stem Cells versus Bone Marrow: A Prespecified Analysis from the Phase III BMT CTN Protocol 0201.</li>
+          <li>Organización Nacional de Trasplantes (ONT). (s. f.). Donación de médula ósea y sangre de cordón umbilical. <a href="https://www.ont.es/" target="_blank" rel="noopener">ont.es</a></li>
+          <li>Aljagthmi, A. A. y Abdel-Aziz, A. K. (2025). Hematopoietic stem cells: Understanding the mechanisms to unleash the therapeutic potential of hematopoietic stem cell transplantation. <i>Stem Cell Research &amp; Therapy, 16</i>, 60. <a href="https://doi.org/10.1186/s13287-024-04126-z" target="_blank" rel="noopener">doi.org/10.1186/s13287-024-04126-z</a></li>
+          <li>Greco, R., et al. (2025). Indications for haematopoietic cell transplantation and CAR-T for haematological diseases, solid tumours and immune disorders: 2025 EBMT practice recommendations. <i>Bone Marrow Transplantation, 60</i>, 1499–1525. <a href="https://doi.org/10.1038/s41409-025-02701-3" target="_blank" rel="noopener">doi.org/10.1038/s41409-025-02701-3</a></li>
+          <li>Junta de Castilla y León. (s. f.). Donación de médula ósea. Portal de Salud. <a href="https://www.saludcastillayleon.es/es/donaciones-trasplantes/donacion-medula-osea" target="_blank" rel="noopener">saludcastillayleon.es</a></li>
+        </ul></div>
+      </div></details>
+
+      <!-- 6 · Después del registro -->
+      <details><summary><span class="qn">6</span>¿Qué pasa después de registrarme? ¿Y si soy compatible con alguien?</summary><div class="body">
+        <p>La donación de médula ósea es un acto voluntario y altruista que puede ayudar a salvar la vida de personas que padecen enfermedades hematológicas, como determinadas leucemias, linfomas o aplasias medulares. El proceso de registro permite que una persona pueda ser localizada en el futuro si su perfil genético resulta compatible con el de un paciente que necesita un trasplante. Es importante conocer qué sucede después de registrarse, así como las etapas que se siguen en caso de encontrar una posible compatibilidad, para tomar una decisión informada y consciente.</p>
+
+        <h4>1. ¿Qué pasa después de registrarme?</h4>
+        <p>Una vez que una persona decide registrarse como donante de médula ósea, recibe información sobre el procedimiento, firma el consentimiento informado y se le extrae una muestra de sangre para determinar su perfil genético, denominado HLA (antígenos leucocitarios humanos).</p>
+        <p>Este perfil se incorpora al Registro Español de Donantes de Médula Ósea (REDMO), que permite buscar posibles donantes compatibles con pacientes que necesitan un trasplante, tanto en España como en otros países.</p>
+        <p>Tras el registro, la persona pasa a formar parte de una base de datos de posibles donantes. Esto no significa que vaya a donar inmediatamente: pueden pasar meses o años, e incluso puede que nunca llegue a ser requerida. Por ello, es importante <b>mantener actualizados los datos de contacto</b> y estar dispuesto a colaborar en caso de que se produzca una posible compatibilidad.</p>
+
+        <h4>2. ¿Qué ocurre si soy compatible con alguien?</h4>
+        <p>Si el registro identifica una posible compatibilidad con un paciente, se contacta con el donante para informarle y valorar si puede continuar con el proceso. A partir de ese momento, se realizan nuevas pruebas para confirmar la compatibilidad y evaluar el estado de salud del donante, garantizando que la donación pueda realizarse de forma segura.</p>
+        <p>Una vez confirmada la compatibilidad y la idoneidad médica, se explica al donante el procedimiento que se llevará a cabo. Existen principalmente dos métodos de donación, explicados en la pregunta anterior: la <b>donación de sangre periférica mediante aféresis</b> y la <b>donación directa de médula ósea</b>. El método de extracción se selecciona según las necesidades del paciente y las características del donante.</p>
+        <p>La donación es voluntaria, altruista y no remunerada. Además, el donante no necesita viajar al lugar donde se encuentra el paciente, ya que la extracción se organiza en el lugar correspondiente y las células se transportan al centro sanitario donde se realizará el trasplante.</p>
+
+        <h4>3. Importancia de la donación de médula ósea</h4>
+        <p>La donación de médula ósea representa una oportunidad terapéutica para personas que padecen enfermedades graves de la sangre y que necesitan un trasplante de células madre hematopoyéticas. Encontrar un donante compatible puede ser complicado, por lo que ampliar el número de personas registradas aumenta las posibilidades de encontrar una compatibilidad adecuada.</p>
+        <p>Registrarse como donante supone un compromiso solidario que puede marcar una diferencia importante en la vida de otra persona. Es fundamental, por tanto, que la decisión se tome con información suficiente, comprendiendo las implicaciones y el compromiso que conlleva.</p>
+
+        <h4>Conclusión</h4>
+        <p>El registro como donante de médula ósea no implica una donación inmediata. La persona pasa a formar parte de un registro que permite localizar posibles compatibilidades con pacientes que necesitan un trasplante. Si se encuentra una compatibilidad, se contacta con el donante, se realizan pruebas adicionales y se valora su estado de salud. Si finalmente se confirma que puede donar, se organiza el procedimiento de extracción de células madre, que puede realizarse mediante sangre periférica o mediante extracción de médula ósea.</p>
+        <p>La donación de médula ósea es un acto voluntario, solidario y altruista que puede contribuir a salvar vidas.</p>
+
+        <div class="biblio"><b>Bibliografía</b><ul>
+          <li>Organización Nacional de Trasplantes. (s. f.). Donación de médula ósea y sangre de cordón umbilical. <a href="https://www.ont.es/informacion-al-ciudadano-3/donacion-de-medula-osea-y-sangre-de-cordon-umbilical-3-6/" target="_blank" rel="noopener">ont.es</a></li>
+          <li>Comunidad de Madrid. (s. f.). Donación de médula ósea. <a href="https://www.comunidad.madrid/salud/donacion-medula-osea" target="_blank" rel="noopener">comunidad.madrid</a></li>
+          <li>Fundación Josep Carreras. (s. f.). Registro Español de Donantes de Médula Ósea (REDMO). <a href="https://fcarreras.org/" target="_blank" rel="noopener">fcarreras.org</a></li>
+        </ul></div>
+      </div></details>
+
+      <!-- 7 · Preparación del paciente receptor -->
+      <details><summary><span class="qn">7</span>¿Cómo se prepara al paciente que recibe el trasplante?</summary><div class="body">
+        <h4>1. Protocolos de tratamiento antes del trasplante</h4>
+        <p><b>¿Qué es el acondicionamiento?</b> Antes de recibir las células madre del donante, el paciente es sometido a un tratamiento denominado acondicionamiento, que combina quimioterapia y, a veces, radioterapia o anticuerpos. Su finalidad es reducir las defensas del receptor para evitar el rechazo de las células del donante y reducir o eliminar las células hematopoyéticas propias de la médula ósea.</p>
+        <p>Existen diferentes maneras de administrar el acondicionamiento y diferentes niveles de intensidad, que dependen del tipo de cáncer, la salud general del paciente y los tratamientos que haya recibido anteriormente:</p>
+        <ul>
+          <li><b>Acondicionamiento mieloablativo:</b> utiliza dosis altas de quimioterapia, con o sin radioterapia, que destruyen prácticamente toda la médula ósea, por lo que solo se puede utilizar en pacientes que toleren tratamientos intensivos.</li>
+          <li><b>Acondicionamiento de intensidad reducida:</b> utiliza dosis más bajas o combinaciones diferentes de quimioterapia y radioterapia; elimina parte de las células cancerosas e inhibe el sistema inmunitario con menos toxicidad, por lo que puede ser una opción para personas mayores o pacientes que no pueden recibir dosis altas.</li>
+        </ul>
+        <p>Una vez finalizado el acondicionamiento, se administran las células madre del donante a través de una vía central o un PICC. Estas viajan por la sangre hasta la médula ósea, donde comienzan a producir células sanguíneas.</p>
+
+        <h4>2. Valoración y estudios pretrasplante</h4>
+        <p>Antes del trasplante, el paciente se somete a diferentes pruebas para comprobar su estado de salud y asegurarse de que puede tolerar el tratamiento:</p>
+        <ul>
+          <li><b>Analítica de sangre:</b> permite conocer las células sanguíneas, la coagulación y el funcionamiento del hígado y los riñones.</li>
+          <li><b>Pruebas de infecciones:</b> serologías para detectar virus y otras infecciones que podrían causar complicaciones durante el trasplante.</li>
+          <li><b>Valoración del corazón y los pulmones:</b> electrocardiograma, ecocardiograma y pruebas respiratorias, según las necesidades del paciente.</li>
+          <li><b>Compatibilidad HLA:</b> se estudia la compatibilidad entre el paciente y el donante para favorecer el éxito del trasplante.</li>
+          <li><b>Valoración dental:</b> se buscan posibles infecciones en la boca que puedan complicarse cuando las defensas disminuyan.</li>
+          <li><b>Valoración nutricional y psicológica:</b> se comprueba el estado nutricional y se ofrece apoyo emocional para afrontar el proceso.</li>
+        </ul>
+        <p>Estas pruebas ayudan a detectar problemas antes del trasplante, prevenir complicaciones y adaptar el tratamiento a cada paciente. También permiten comprobar que el paciente está preparado para recibir las células del donante.</p>
+
+        <h4>3. Inmunodepresión y complicaciones</h4>
+        <p>La <b>inmunodepresión</b> es la disminución de la actividad o eficacia del sistema inmunitario, que reduce la capacidad del cuerpo para combatir infecciones y enfermedades.</p>
+        <p>La <b>inmunosupresión</b> en el trasplante de médula es el tratamiento farmacológico que reduce la actividad del sistema inmunitario para prevenir el rechazo del injerto (evitando que las defensas del receptor destruyan las células madre infundidas) y para prevenir o tratar la enfermedad de injerto contra el huésped (que los linfocitos del donante ataquen a los tejidos del receptor). Se realiza principalmente en los trasplantes alogénicos (cuando las células provienen de un donante) y suele mantenerse durante unos 6 meses tras el trasplante. Este proceso puede causar distintas complicaciones:</p>
+        <ul>
+          <li><b>Infecciones (la causa más frecuente):</b> bacterianas, víricas o fúngicas, habituales sobre todo durante los primeros meses, que pueden causar consecuencias graves como neumonía, infección por citomegalovirus u hongos. También pueden reactivarse virus que estaban latentes en el cuerpo, como el herpes simple.</li>
+          <li><b>Toxicidad orgánica y metabólica por fármacos:</b> daño renal e hipertensión (por los inhibidores de la calcineurina); alteraciones metabólicas y óseas por el uso prolongado de corticoides (aumento de glucosa y colesterol, pérdida de masa ósea, retención de líquidos); toxicidad hematológica y vascular (disminución de glóbulos blancos y plaquetas, o alteraciones vasculares graves como la microangiopatía trombótica asociada a trasplante); y efectos neurológicos y digestivos (temblores, dolor de cabeza, náuseas, diarrea…).</li>
+          <li><b>Complicaciones inmunitarias específicas:</b> el trastorno linfoproliferativo postrasplante (PTLD), una proliferación anormal de linfocitos B asociada normalmente al virus de Epstein-Barr cuando hay mucha inmunosupresión; y un menor efecto injerto contra leucemia, ya que si la inmunosupresión es excesiva las células del donante pierden parte de su capacidad para eliminar células tumorales residuales, lo que aumenta el riesgo de recaída.</li>
+        </ul>
+
+        <h4>4. Cuando donamos médula ósea… ¿existe riesgo de infección?</h4>
+        <p>El miedo a la donación suele estar relacionado con la desinformación, ya que se trata de un proceso seguro y sin consecuencias a largo plazo. La médula ósea se regenera por completo tras una donación, sin provocar pérdida de defensas ni secuelas. La recuperación del donante suele ser rápida: si se realiza mediante donación de sangre periférica, la recuperación es prácticamente inmediata, y si es por extracción directa a través de la pelvis suele requerir un día de ingreso y observación por la seguridad del donante.</p>
+        <p>El riesgo de infección asociado a la donación es muy bajo. En la extracción directa mediante punción en el hueso de la pelvis puede producirse excepcionalmente una infección en la zona de la punción, aunque es muy poco frecuente porque el proceso se realiza en condiciones de esterilidad y bajo supervisión médica.</p>
+        <p>También es importante prevenir la transmisión de enfermedades infecciosas al receptor. Para ello, antes de la donación se realizan controles médicos y análisis de sangre que permiten detectar posibles infecciones transmisibles como el VIH o las hepatitis B y C. Gracias a los controles sanitarios, las medidas de higiene y el uso de material estéril, se reduce considerablemente el riesgo de infección tanto para el donante como para el receptor.</p>
+
+        <h4>5. Prevención de infecciones y aislamiento protector</h4>
+        <p>Las infecciones son una de las principales causas de morbimortalidad en el trasplante de progenitores hematopoyéticos (TPH). El régimen de acondicionamiento provoca neutropenia profunda y mucositis, el paciente porta un catéter venoso central y, en el trasplante alogénico, recibe inmunosupresores para prevenir la enfermedad injerto contra receptor. El riesgo varía según la fase: antes del injerto predominan las infecciones bacterianas y fúngicas; hasta el día 100 destacan el citomegalovirus, <i>Pneumocystis jirovecii</i> y <i>Aspergillus</i>; y después persiste la inmunodeficiencia, sobre todo si hay EICR crónica (Tomblyn et al., 2009).</p>
+        <p><b>Aislamiento protector.</b> Su objetivo es proteger al paciente inmunodeprimido de los microorganismos del entorno, al contrario que otros aislamientos (Siegel et al., 2007). Incluye habitación individual con filtros HEPA y presión positiva, control de visitas (higiene de manos, mascarilla y exclusión de personas con síntomas), retirada de plantas y flores y limpieza frecuente de superficies. La evidencia es más sólida para el conjunto de medidas combinadas que para el aislamiento simple por sí solo (Nauseef y Maki, 1981; Schlesinger et al., 2009).</p>
+        <p><b>Cuidados de enfermería:</b></p>
+        <ul>
+          <li>Higiene de manos según los cinco momentos de la OMS (OMS, 2009).</li>
+          <li>Higiene corporal diaria con jabón antiséptico y vigilancia de la piel.</li>
+          <li>Higiene bucal con cepillo suave, enjuagues pautados y valoración diaria de la mucosa (Carreras et al., 2019).</li>
+          <li>Catéter venoso central: técnica aséptica estricta, desinfección del conector antes de cada acceso y revisión diaria del punto de inserción.</li>
+          <li>Alimentación segura: alimentos bien cocinados, fruta pelada y lácteos pasteurizados (Tomblyn et al., 2009).</li>
+          <li>Vigilancia clínica: la fiebre en el paciente neutropénico es una urgencia; se avisa de inmediato, se extraen hemocultivos y se inicia antibioterapia empírica.</li>
+        </ul>
+        <p><b>Profilaxis farmacológica.</b> Se pauta según el riesgo: antibacteriana (fluoroquinolonas durante la neutropenia), antifúngica (Maertens et al., 2018), antiviral frente a herpes simple y varicela zóster (Styczynski et al., 2009) y CMV (Ljungman et al., 2019), y frente a <i>Pneumocystis</i> tras el injerto. Enfermería administra estos fármacos y vigila su tolerancia.</p>
+        <p><b>Educación al alta.</b> Se enseña al paciente y a la familia a mantener la higiene, evitar multitudes, obras y contacto con personas enfermas, reconocer los signos de alarma (fiebre, escalofríos, enrojecimiento del catéter) y seguir el calendario de revacunación. Las vacunas de virus vivos están contraindicadas mientras exista inmunosupresión (Tomblyn et al., 2009).</p>
+        <p>En conclusión, la prevención de infecciones en el TPH combina aislamiento protector, higiene rigurosa, profilaxis y educación, y enfermería es clave por su presencia continua y la detección precoz de signos de infección.</p>
+
+        <h4>6. Cuidados de enfermería, educación sanitaria y conclusión</h4>
+        <p>Los cuidados tienen como objetivo preparar al paciente para el trasplante, prevenir infecciones y detectar precozmente posibles complicaciones. Se pueden dividir en dos partes:</p>
+        <ul>
+          <li><b>Antes del trasplante:</b> valoración del paciente (antecedentes, alergias, tratamientos…); detección y tratamiento de posibles focos infecciosos; revisión del calendario de vacunas; higiene corporal y bucodental correcta; y preparación psicológica para resolver dudas y reducir la ansiedad.</li>
+          <li><b>Después del trasplante:</b> control de las constantes vitales (temperatura y otros parámetros); vigilancia de signos de infección como fiebre, escalofríos o dolor; y administración de la medicación con control analítico.</li>
+        </ul>
+        <p>La educación sanitaria ayuda al paciente y a su familia a entender los riesgos de la inmunodepresión y a aprender a prevenir infecciones: mantener una buena higiene personal y ambiental, una dieta equilibrada y segura, y seguir el tratamiento correctamente.</p>
+        <p>En conclusión, preparar al paciente receptor es esencial para asegurar el éxito del trasplante y reducir el riesgo de infecciones. La inmunosupresión reduce las defensas del cuerpo y hace que el paciente sea más vulnerable a los microorganismos, por lo que hay que centrarse en la prevención, la vigilancia clínica y la administración segura del tratamiento, además de educar al paciente y a su familia para que adopten buenos hábitos y participen activamente en su recuperación.</p>
+
+        <div class="biblio"><b>Bibliografía</b><ul>
+          <li>Centers for Disease Control and Prevention. Infection control: organ transplantation. <a href="https://www.cdc.gov/infection-control/hcp/organ-transplantation/index.html" target="_blank" rel="noopener">cdc.gov</a></li>
+          <li>KDIGO Clinical Practice Guideline on the Evaluation and Management of Candidates for Kidney Transplantation. <i>Transplantation</i>. journals.lww.com/transplantjournal</li>
+          <li>International Society for Heart and Lung Transplantation. (2024). Guideline for the care of heart transplant candidates. <a href="https://www.ishlt.org/docs/default-source/standards-guidelines/2024_guideline_careofhtxcandidates.pdf" target="_blank" rel="noopener">ishlt.org</a></li>
+          <li>Fred Hutch. Preparing for Transplant [Educación para pacientes]. patient-education.fredhutch.org</li>
+          <li>National Library of Medicine. NCBI Bookshelf NBK608275. <a href="https://www.ncbi.nlm.nih.gov/books/NBK608275/" target="_blank" rel="noopener">ncbi.nlm.nih.gov</a></li>
+          <li>Memorial Sloan Kettering Cancer Center. Autologous stem cell transplant: a guide for patients and caregivers. <a href="https://www.mskcc.org/cancer-care/patient-education/autologous-stem-cell-transplant-guide-patients-caregivers" target="_blank" rel="noopener">mskcc.org</a></li>
+          <li>Público. La verdad sobre donar médula ósea: ni es peligroso ni deja secuelas.</li>
+          <li>Organización Nacional de Trasplantes. Guía del donante de médula. <a href="https://www.ont.es/wp-content/uploads/2023/07/Guia-del-donante-de-Medula.pdf" target="_blank" rel="noopener">ont.es</a></li>
+          <li>Hospital Universitario Fundación Jiménez Díaz. Trasplante alogénico: qué conlleva el tratamiento. <a href="https://www.fjd.es/comprehensivecancer/es/area-paciente/cancer/informacion-soporte-paciente/informacion-general/tratamiento/trasplante-celulas-madre-medula-osea/trasplante-alogenico/conlleva-tratamiento" target="_blank" rel="noopener">fjd.es</a></li>
+          <li>Mayo Clinic. Acondicionamiento de intensidad reducida. <a href="https://www.mayoclinic.org/es/departments-centers/bone-marrow-transplant/experience-in-reduced-intensity-conditioning/gnc-20240141" target="_blank" rel="noopener">mayoclinic.org</a></li>
+          <li>Rennert, W. P., Smith, M. J., Cormier, K. A. y Austin, A. E. (2024). Supportive Care of Hematopoietic Stem Cell Donors. <i>Clinical Hematology International, 6</i>(1), 43–50. <a href="https://doi.org/10.46989/001c.92460" target="_blank" rel="noopener">doi.org/10.46989/001c.92460</a></li>
+          <li>Carreras, E., Dufour, C., Mohty, M. y Kröger, N. (Eds.). (2019). <i>The EBMT handbook: Hematopoietic stem cell transplantation and cellular therapies</i> (7.ª ed.). Springer.</li>
+          <li>Ljungman, P., de la Cámara, R., Robin, C., Crocchiolo, R., Einsele, H., Hill, J. A., … Cordonnier, C. (2019). Guidelines for the management of cytomegalovirus infection in patients with haematological malignancies and after stem cell transplantation from the 2017 European Conference on Infections in Leukaemia (ECIL 7). <i>The Lancet Infectious Diseases, 19</i>(8), e260–e272.</li>
+          <li>Maertens, J. A., Girmenia, C., Brüggemann, R. J., Duarte, R. F., Kibbler, C. C., Ljungman, P., … Cordonnier, C. (2018). European guidelines for primary antifungal prophylaxis in adult haematology patients. <i>Journal of Antimicrobial Chemotherapy, 73</i>(12), 3221–3230.</li>
+          <li>Nauseef, W. M. y Maki, D. G. (1981). A study of the value of simple protective isolation in patients with granulocytopenia. <i>The New England Journal of Medicine, 304</i>(8), 448–453.</li>
+          <li>Organización Mundial de la Salud. (2009). <i>Guía de la OMS sobre higiene de manos en la atención de la salud</i>. OMS.</li>
+          <li>Schlesinger, A., Paul, M., Gafter-Gvili, A., Rubinovitch, B. y Leibovici, L. (2009). Infection-control interventions for cancer patients after chemotherapy: a systematic review and meta-analysis. <i>The Lancet Infectious Diseases, 9</i>(2), 97–107.</li>
+          <li>Siegel, J. D., Rhinehart, E., Jackson, M., Chiarello, L. y Healthcare Infection Control Practices Advisory Committee. (2007). <i>Guideline for isolation precautions: Preventing transmission of infectious agents in health care settings</i>. Centers for Disease Control and Prevention.</li>
+          <li>Styczynski, J., Reusser, P., Einsele, H., de la Cámara, R., Cordonnier, C., Ward, K. N., … Ljungman, P. (2009). Management of HSV, VZV and EBV infections in patients with hematological malignancies and after SCT. <i>Bone Marrow Transplantation, 43</i>(10), 757–770.</li>
+          <li>Tomblyn, M., Chiller, T., Einsele, H., Gress, R., Sepkowitz, K., Storek, J., … Boeckh, M. (2009). Guidelines for preventing infectious complications among hematopoietic cell transplantation recipients: a global perspective. <i>Biology of Blood and Marrow Transplantation, 15</i>(10), 1143–1238.</li>
+          <li>American Cancer Society. (s. f.). Efectos secundarios de trasplante de células madre o médula ósea. Cancer.org [citado el 1 de diciembre de 2026].</li>
+          <li>López Carballeira, A., Liñares Paz, M., Trujillo Ariza, M. V., de Alegría Alonso, A. X. M., Sánchez Paniagua, I. y Domínguez Robla, M. (2014). Complicaciones de los trasplantes de médula ósea en edad pediátrica. SERAM 2014 EPOS.</li>
+          <li>Mayo Clinic. (2024). Trasplante de médula ósea: información [citado el 1 de diciembre de 2026].</li>
+          <li>Madero, L. Trasplante de médula ósea en las inmunodeficiencias primarias.</li>
+        </ul></div>
+      </div></details>
     </section>
+
 
     <section id="m-podcast">
       <span class="kicker">Escucha</span>
